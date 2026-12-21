@@ -1,0 +1,260 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f2f5;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.left-column,
+.right-column {
+    flex: 1;
+    min-width: 0;
+    background-color: #e9edf2;
+    border: 1px solid #c5ccd5;
+    padding: 6px;
+}
+
+header {
+    background-color: #203c60;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin: 0 0 5px;
+}
+
+header p {
+    font-size: 13px;
+    margin: 5px 0 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    background-color: #49698e;
+    border-radius: 4px;
+}
+
+main {
+    padding: 5px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #d9dee5;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 12px;
+    transition: box-shadow 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+h2 {
+    color: #203c60;
+    font-size: 21px;
+    margin: 0 0 12px;
+}
+
+h3 {
+    color: #203c60;
+    font-size: 15px;
+}
+
+.profile-picture {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #cbd9ee;
+    position: relative;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.head {
+    width: 35px;
+    height: 35px;
+    background-color: #8297b3;
+    border-radius: 50%;
+    position: absolute;
+    top: 18px;
+    left: 38px;
+}
+
+.body-shape {
+    width: 60px;
+    height: 55px;
+    background-color: #8297b3;
+    border-radius: 50% 50% 0 0;
+    position: absolute;
+    bottom: -12px;
+    left: 25px;
+}
+
+.card p {
+    font-size: 13px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th {
+    background-color: #203c60;
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+.interest-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.interest-box {
+    flex: 1 1 130px;
+}
+
+.interest-box li {
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+.contact-card {
+    margin: 5px 5px 15px;
+    padding: 15px;
+}
+
+.contact-card h2 {
+    font-size: 20px;
+}
+
+form label {
+    display: block;
+    font-size: 13px;
+    margin: 12px 0 4px;
+}
+
+form input:not([type="radio"]):not([type="checkbox"]),
+form select,
+form textarea {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #203c60;
+    box-shadow: 0 0 4px #8297b3;
+}
+
+fieldset {
+    border: 1px solid #bbb;
+    margin: 12px 0;
+    padding: 8px;
+}
+
+fieldset legend {
+    font-size: 13px;
+}
+
+fieldset label {
+    display: inline-block;
+    margin: 3px;
+    font-size: 12px;
+}
+
+fieldset input {
+    margin: 0 3px;
+}
+
+button {
+    background-color: #203c60;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #49698e;
+}
+
+footer {
+    background-color: #d7e1f1;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+    .page {
+        flex-direction: column;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+
+.interests-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hobbies,
+.goals {
+    flex: 1;
+}
